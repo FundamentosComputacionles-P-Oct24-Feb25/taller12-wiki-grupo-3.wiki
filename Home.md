@@ -2,4 +2,4 @@
 
 # Errores en un Programa
 
-![Errores en un programa](https://github.com/user-attachments/assets/1616d627-e21f-4159-b586-a40e6414a18d)
+![Colorful Illustrative Concept Map Graph ](https://github.com/user-attachments/assets/1e3b8389-45d9-4348-878f-77777eede10a)
